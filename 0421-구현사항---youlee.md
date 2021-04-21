@@ -1,5 +1,6 @@
-## 0421 Config part Config app, cpp 구현사항<br>
-### - Writer Youlee
+## 0421 Config part Config app, cpp 구현사항
+
+### -Writer Youlee
 
 
 
@@ -7,7 +8,8 @@
 
   ```c++
   //function name change
-  int parse(const char *filename);
+  //parsing
+  int load_config(const char *filename);
   -> int pull(const char *filename);
   ```
 
