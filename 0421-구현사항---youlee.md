@@ -2,13 +2,11 @@
 
 ### -Writer Youlee
 
-
-
 - 함수명 변경사항
 
   ```c++
   //function name change
-  //parsing
+  //Config.hpp -> function name change
   int load_config(const char *filename);
   -> int pull(const char *filename);
   ```
