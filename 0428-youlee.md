@@ -26,6 +26,7 @@ res = BUFFER_SIZE;
   
 ```
 
+<hr/>
 ConfigRequest class 는 결국 Config 파일에서 Request에 대한 파일정보만을 담고있는 데이터베이스라고 기억하는것이 좋다.
 
 그외에 /srcs/config/config.hpp 에 Config관련 헤더파일 include 추가.
