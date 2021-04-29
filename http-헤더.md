@@ -1,20 +1,20 @@
-# 🪖http 헤더 (필요한 것만)
-
-## 📋목차
+# 📋목차
 
 + [공통헤더 general-header](#공통헤더-general-header)
 + [요청헤더 request-header](#요청헤더-request-header)
 + [응답헤더 response-header](#응답헤더-response-header)
 + [엔티티헤더 entity-header](#엔티티헤더-entity-header)
 
+---
 
-## 공통헤더 general-header
 
-### Date
+# 🎈공통헤더 general-header
+
+## Date
 
 > Date: Thu, 12 Jul 2018 03:12:27 GMT
 
-### Transfer-Encoding
+## Transfer-Encoding
 
 > Transfer-Encoding: chunked
 
@@ -26,9 +26,9 @@ http/1.0 은 지원하지 않음
 
 
 
-## 요청헤더 request-header
+# 🎈요청헤더 request-header
 
-### Host
+## Host
 
 > Host: www.zerocho.com
 
@@ -36,23 +36,23 @@ http/1.0 은 지원하지 않음
 
 Host는 하나만 있어야된다
 
-### User-Agent
+## User-Agent
 
 > User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.99 Safari/537.36
 
 클라이언트 및 운영체제 정보
 
-### Accept-Charsets
+## Accept-Charsets
 
 > Accept-Charset: utf-8
 
 accept는 클라가 서버한테 요구하는 양식이다
 
-### Accept-Language
+## Accept-Language
 
 > Accept-Language: ko, en-US
 
-### Authorization
+## Authorization
 
 > Authorization: Bearer XXXXXXXXXXXXX
 
@@ -62,7 +62,7 @@ accept는 클라가 서버한테 요구하는 양식이다
 
 401응답을 수신한 후, 이 헤더를 추가해서 요청한다
 
-### Referer
+## Referer
 
 > Referer: https://www.zerocho.com/category/JavaScript
 
@@ -72,49 +72,49 @@ accept는 클라가 서버한테 요구하는 양식이다
 
 
 
-## 응답헤더 response-header
+# 🎈응답헤더 response-header
 
-### Location
+## Location
 
 > HTTP/1.1 302 Found
 > Location: /
 
 300번대 또는 201 Created 응답일 때, Location 주소로 클라가 리다이렉트함
 
-### Retry-After
+## Retry-After
 
 > Retry-After: Fri, 31 Dec 1999 23:59:59 GMT
 > Retry-After: 120
 
-### Server
+## Server
 
 >  Server: CERN/3.0 libwww/2.17
 
 서버의 소프트웨어 정보
 
-### WWW-Authenticate
+## WWW-Authenticate
 
 ---
 
 
 
-## 엔티티헤더 entity-header
+# 🎈엔티티헤더 entity-header
 
-### Content-Language
+## Content-Language
 
 사용자의 언어
 
-### Content-Length
+## Content-Length
 
 > Content-Length: 52
 
 본문크기를 바이트 단위로 표시
 
-### Content-Type
+## Content-Type
 
 > Content-Type: text/html; charset=utf-8
 
-### Allow
+## Allow
 
 > Allow: GET, HEAT, PUT
 >
@@ -122,16 +122,16 @@ accept는 클라가 서버한테 요구하는 양식이다
 
 아래 예시는 GET 요청만 받겠다는 뜻
 
-### Content-Location
+## Content-Location
 
-### Last-Modified
+## Last-Modified
 
 오리진 서버가 마지막으로 수정된 날짜
 
 ---
 
 
-## 📚reference
+# 📚reference
 
 + 헤더 종류 구분: https://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html
 + 헤더 예시: https://www.zerocho.com/category/HTTP/post/5b3ba2d0b3dabd001b53b9db
