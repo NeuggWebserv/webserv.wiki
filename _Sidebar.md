@@ -1,3 +1,26 @@
+# 📝정리노트
+
+<details>
+<summary>http</summary>
+<div markdown="1">
+
++ [http 헤더](https://github.com/NeuggWebserv/webserv/wiki/http-%ED%97%A4%EB%8D%94)
+
+</div>
+</details>
+
+
+<details>
+<summary>cgi</summary>
+<div markdown="1">
+
+
+
+</div>
+</details>
+
+---
+
 # 🧑‍💻구현사항
 
 <details>
