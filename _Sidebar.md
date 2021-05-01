@@ -51,3 +51,7 @@
 
 </div>
 </details>
+
+---
+
+# [📜코드 작성 규칙](https://github.com/NeuggWebserv/webserv/wiki/Code-Rule)
