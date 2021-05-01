@@ -10,8 +10,8 @@
 ### variable name  -> snake_form, start with noun<br>
 <hr>
 
-## commit message -> ex) git commit -m "Commit this"<br>
+### commit message -> ex) git commit -m "Commit this"<br>
 <hr>
 
 ### updated by sseo(05/01/2021)<br>
-RTFM!!!!!
+### RTFM!!!!!
