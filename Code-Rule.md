@@ -1,4 +1,4 @@
-# Name Rule<br>
+# 📜Name Rule<br>
 
 <hr>
 
@@ -18,7 +18,7 @@
 
 <hr>
 
-# commit message
+# 💬commit message
 
 + git commit -m "**Commit this**"<br>
 
@@ -30,9 +30,9 @@
 
 
 
-### history
+## 📌history
 
-**✏️updated by sseo(05/01/2021)**<br>
+**updated by sseo(05/01/2021)**<br>
 
-**✏️updated by junkang(05/01/2021)**<br>
+**updated by junkang(05/01/2021)**<br>
 
