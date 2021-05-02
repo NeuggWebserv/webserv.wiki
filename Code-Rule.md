@@ -1,7 +1,5 @@
 # 📜Name Rule<br>
 
-<hr>
-
 + file name -> 🐫PascalForm<br>
 
 + class name -> 🐫PascalForm<br>
