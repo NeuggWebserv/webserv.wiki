@@ -41,6 +41,8 @@
 <summary>server</summary>
 <div markdown="1">
 
++ [Server](https://github.com/NeuggWebserv/webserv/wiki/server#server)
++ [ServerSocket](https://github.com/NeuggWebserv/webserv/wiki/server#serversocket)
 
 </div>
 </details>
