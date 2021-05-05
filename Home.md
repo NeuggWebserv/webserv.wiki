@@ -7,5 +7,5 @@ webserve는 nginx같은 http 웹서버를 만드는 42프로젝트입니다
 
 # 📋상세 내용
 + [config](https://github.com/NeuggWebserv/webserv/wiki/config)<br>
-+ [server]()<br>
++ [server](https://github.com/NeuggWebserv/webserv/wiki/server)<br>
 + [utils]()<br>
