@@ -1,11 +1,11 @@
-# 클래쓰 목차
+가장 큰 놈, 대빵임
+
+# 📋클래쓰 목차
 
 + [Server](#Server)
 + [ServerSocket](#ServerSocket)
 
 # Server
-
-가장 큰 놈, 대빵임
 
 ## 멤버함수
 
@@ -13,7 +13,7 @@
 
 파일 파싱해서 Config 객체에 저장
 
-+ config.pull 호출
++ [config.pull]() 호출
 
 ### 📌set_socket
 
@@ -71,3 +71,4 @@ reading_status에 덮어씌울 fd_status
 
 select 함수 사용 시, 0번재 인자로 넣어줌
 
+# ServerSocket
