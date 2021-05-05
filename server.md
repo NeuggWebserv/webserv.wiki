@@ -1,23 +1,21 @@
-# 클래쓰 소개
+# 클래쓰 목차
 
 + [Server](#Server)
-+ [Config](#Config)
-+ [Request](#Request)
-+ [Response](#Response)
-
-
++ [ServerSocket](#ServerSocket)
 
 # Server
 
+가장 큰 놈, 대빵임
+
 ## 멤버함수
 
-### set_config
+### 📌set_config
 
 파일 파싱해서 Config 객체에 저장
 
 + config.pull 호출
 
-### set_socket
+### 📌set_socket
 
 config의 모든 t_listen(host, port)을 받아다가 서버측 소켓을 만들고 listen하도록 함
 
@@ -29,7 +27,7 @@ config의 모든 t_listen(host, port)을 받아다가 서버측 소켓을 만들
 + bind
 + listen
 
-### run
+### 📌run
 
 [fd_status](#fd_set-fd_status) 를 이용해서 클라측 소켓으로부터 정보를 받고 보냄
 
