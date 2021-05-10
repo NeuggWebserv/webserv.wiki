@@ -103,6 +103,8 @@
 
   > WWW-Authenticate: Basic realm="Access to. he staging site", charset="UTF-8"
 
+  > WWW-Authenticate: Newauth realm="apps", type=1, title="Login to \"apps\"", Basic realm="simple"
+
   + type
 
     + Authentication type (인증 유형)
