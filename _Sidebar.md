@@ -6,6 +6,8 @@
 
 + [http 헤더](https://github.com/NeuggWebserv/webserv/wiki/http-%ED%97%A4%EB%8D%94)
 
++ [WWW-Authenticate: Basic](https://github.com/NeuggWebserv/webserv/wiki/WWW-Authenticate:-Basic)
+
 </div>
 </details>
 
