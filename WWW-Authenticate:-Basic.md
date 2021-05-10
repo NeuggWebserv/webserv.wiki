@@ -34,7 +34,7 @@ Basic은 인증 type의 한 종류이다
 
 # 🎈방법
 
-![스크린샷 2021-05-10 오후 11.54.16](/Users/kangjunhyeon/Library/Application Support/typora-user-images/스크린샷 2021-05-10 오후 11.54.16.png)
+<img width="756" alt="스크린샷 2021-05-11 오전 12 14 04" src="https://user-images.githubusercontent.com/59286081/117682734-561ce880-b1ee-11eb-87f6-2823005eaea1.png">
 
 1. 서버가 클라에게 401(Unauthorized) 응답코드를 보냅니다. 그리고 `WWW-Authenticate` 응답 헤더로 인증방식을 알려줍니다. 응답 헤더는 하나 이상의 challenge를 포함하고 있습니다
 2. Authorization을 포함한 요청헤더로 자격증명을 합니다
