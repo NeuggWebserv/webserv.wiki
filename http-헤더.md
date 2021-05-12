@@ -25,6 +25,8 @@
 
   http/1.0 은 지원하지 않음
 
+  📚[chunked 예시](https://b.pungjoo.com/entry/Transfer-Encoding-chunked-VS-Content-Length)
+
   ---
 
   
@@ -184,4 +186,4 @@
   + WWW-Authenticate
     + 문법: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/WWW-Authenticate#syntax
     + 인증 체계 목록: https://www.iana.org/assignments/http-authschemes/http-authschemes.xhtml
-
+  + chunked 예시: https://b.pungjoo.com/entry/Transfer-Encoding-chunked-VS-Content-Length
